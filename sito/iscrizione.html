@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti - Las Vegas Aces</title>
+</head>
+<body>
+    <nav>
+    <a href="index.html">Home</a> |
+    <a href="storia.html">Storia</a> |
+    <a href="approfondimento.html">Approfondimento</a> |
+    <a href="dati.html">Classifica</a> |
+    <a href="iscrizione.html">Iscrizione</a>
+  </nav>
+  </header>
+
+  <main>
+    <h2>Iscriviti alla newsletter delle <em>Aces</em></h2>
+    <p>Compila il modulo per ricevere notizie, risultati e curiosità sulle <em>Las Vegas Aces</em>.</p>
+
+    <form>
+
+      <fieldset>
+        <legend><strong>Dati personali</strong></legend>
+
+        <p>
+          <label for="nome">Nome e cognome:</label>
+          <input type="text" id="nome" name="nome" placeholder="Mario Rossi">
+        </p>
+
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="mario@esempio.it">
+        </p>
+
+        <p>
+          <label for="eta">Età (da 10 a 99 anni):</label>
+          <input type="number" id="eta" name="eta" min="10" max="99">
+        </p>
+
+        <p>
+          <label for="nascita">Data di nascita:</label>
+          <input type="date" id="nascita" name="nascita">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Le tue preferenze</strong></legend>
+
+        <p>Come segui le <em>Aces?</em></p>
+        <p>
+          <input type="radio" id="seguo-tv" name="seguo" value="tv">
+          <label for="seguo-tv">In TV</label>
+
+          <input type="radio" id="seguo-online" name="seguo" value="online">
+          <label for="seguo-online">Online</label>
+
+          <input type="radio" id="seguo-stadio" name="seguo" value="stadio">
+          <label for="seguo-stadio">Dal vivo</label>
+        </p>
+
+        <p>
+          <label for="giocatrice">Giocatrice preferita:</label>
+          <select id="giocatrice" name="giocatrice">
+            <option value="">-- Scegli --</option>
+            <option value="wilson">A'ja Wilson</option>
+            <option value="plum">Kelsey Plum</option>
+            <option value="gray">Chelsea Gray</option>
+            <option value="young">Jackie Young</option>
+            <option value="altra">Un'altra giocatrice</option>
+          </select>
+        </p>
+
+        <p>
+          <input type="checkbox" id="privacy" name="privacy">
+          <label for="privacy">Accetto il trattamento dei miei dati personali</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Messaggio</strong></legend>
+
+        <p>
+          <label for="messaggio">Scrivici cosa vorresti trovare nel sito:</label><br>
+          <textarea id="messaggio" name="messaggio" rows="5" cols="40"></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Iscriviti</button>
+        <button type="reset">Cancella</button>
+      </p>
+
+    </form>
+  </main>
+
+</body>
+</html>
